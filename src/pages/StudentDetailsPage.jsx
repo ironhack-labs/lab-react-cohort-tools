@@ -1,13 +1,15 @@
-import { Link } from "react-router";
+import { Link, useParams } from "react-router";
 import placeholderImage from "./../assets/placeholder.png";
 import studentsData from "./../assets/students.json";
 
 function StudentDetailsPage() {
 
+  const params = useParams();
+
   // Find the current student profile by id.
   // In this case, the student with id 1. The `studentId` is hard-coded for now.
   // This could be a URL parameter from React Router, e.g. /students/:studentId
-  const studentId = "1";
+  const studentId = params.studentId;
   const studentProfile = studentsData.find((student) => student._id === studentId);
 
   return (
