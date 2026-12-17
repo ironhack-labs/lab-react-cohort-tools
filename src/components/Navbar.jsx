@@ -15,9 +15,7 @@ function Navbar() {
         </div>
 
         <div className="flex justify-center w-1/2">
-        <span className="text-xl">
-            Cohort Tools
-i          </span>
+        <span className="text-xl"> Cohort Tools </span>
         </div>
 
         <div className="w-1/4 flex justify-end mr-4">
